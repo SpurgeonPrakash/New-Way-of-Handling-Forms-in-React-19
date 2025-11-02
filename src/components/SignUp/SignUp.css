@@ -1,0 +1,64 @@
+.container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: #161b22;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  border: 1px solid #30363d;
+  padding: 2rem 1rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.title {
+  text-align: center;
+  color: #58a6ff;
+  margin-bottom: 1rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.formGroup label {
+  font-size: 0.8rem;
+}
+
+.formGroup input {
+  padding: 0.3rem;
+  border-radius: 5px;
+  outline: none;
+  border: none;
+}
+
+.submit {
+  background-color: #58a6ff;
+  border: 0;
+  padding: 0.3rem 0.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submit:disabled {
+  cursor: not-allowed;
+}
+
+.message {
+  text-align: center;
+  margin: 1rem 0;
+}
+.successMsg {
+  color: green;
+}
+.errorMsg {
+  color: red;
+}
